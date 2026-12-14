@@ -1,3 +1,4 @@
 node_modules/
+.venv-bag/
 design/sticker-review/
 design/check-*.png
