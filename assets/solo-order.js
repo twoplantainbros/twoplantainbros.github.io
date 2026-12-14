@@ -131,7 +131,7 @@
           script.onerror = function () {
             delete window[callbackName];
             script.remove();
-            onDone({ error: "Could not reach checkout. Try again or email twoplantainbros@gmail.com." });
+            onDone({ error: "Could not reach checkout. Try again or email us." });
           };
           document.body.appendChild(script);
         }

@@ -207,6 +207,7 @@ html.is-in-stock .sold-out-only {
   font-size: 13px;
 }
 
+.g-header__order,
 .g-header__waitlist {
   min-height: 44px;
   font-size: 15px;
@@ -214,6 +215,7 @@ html.is-in-stock .sold-out-only {
   flex-shrink: 0;
 }
 
+.g-header__order-short,
 .g-header__waitlist-short {
   display: none;
 }
@@ -262,20 +264,19 @@ html.is-in-stock .sold-out-only {
     margin-left: auto;
   }
 
+  .g-header__order,
   .g-header__waitlist {
-    padding: 0 10px;
-    font-size: 11px;
+    padding: 0 12px;
+    font-size: 13px;
     min-height: 40px;
-    max-width: 118px;
-    text-align: center;
-    line-height: 1.15;
-    white-space: normal;
   }
 
+  .g-header__order-long,
   .g-header__waitlist-long {
     display: none;
   }
 
+  .g-header__order-short,
   .g-header__waitlist-short {
     display: inline;
   }
@@ -633,6 +634,37 @@ html.is-in-stock .sold-out-only {
   height: auto;
   display: block;
   filter: drop-shadow(0 14px 14px rgba(34, 19, 11, 0.32));
+}
+
+img[src*="bag-churro"] {
+  object-fit: contain;
+}
+
+.g-bowl-bag img[src*="bag-churro"] {
+  width: 165%;
+  max-width: none;
+  margin-left: -18%;
+}
+
+.g-stage__bag[data-flavor="churro"],
+.m-stage__bag-img[data-flavor="churro"] {
+  width: 42%;
+  left: -12%;
+}
+
+.g-stage__bag[data-flavor="churro"].is-active,
+.m-stage__bag-img[data-flavor="churro"].is-active {
+  transform: translateY(0) rotate(-2deg);
+}
+
+.g-flavor-card__bag img[src*="bag-churro"] {
+  width: auto;
+  max-width: 100%;
+  height: clamp(120px, 20vw, 200px);
+}
+
+.g-flavor-page__bag[src*="bag-churro"] {
+  max-width: min(100%, 420px);
 }
 
 .g-bowl-btn:hover .g-bowl-bag,
@@ -1681,6 +1713,17 @@ html.is-in-stock .sold-out-only {
   text-transform: uppercase;
   color: rgba(246, 240, 230, 0.55);
   margin-bottom: 10px;
+}
+
+.g-footer__link {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin-bottom: 8px;
+}
+
+.g-footer__link:last-child {
+  margin-bottom: 0;
 }
 
 .g-footer__legal {

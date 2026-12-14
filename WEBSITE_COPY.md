@@ -6,7 +6,7 @@ Edit tone and wording in this file, then ask to **sync copy to the site**. Each 
 
 **Waitlist form URL:** `https://forms.gle/Fcv5u5New5oidTjJ7` (`waitlist-config.json`)
 
-**Contact email:** `twoplantainbros@gmail.com`
+**Contact email:** `himanshu@gambitchips.com`, `atharv@gambitchips.com` (mailto link label: Email us)
 
 ---
 
@@ -19,7 +19,7 @@ Edit tone and wording in this file, then ask to **sync copy to the site**. Each 
 | `global.nav.about` | Header | About |
 | `global.nav.shop` | Header | Shop |
 | `global.footer.line1` | Footer | © Gambit · Waffle cut plantain chips · gambitchips.com |
-| `global.footer.email` | Footer link label | twoplantainbros@gmail.com |
+| `global.footer.email` | Footer / FAQ link label | Email us |
 
 ---
 
@@ -226,7 +226,7 @@ Edit tone and wording in this file, then ask to **sync copy to the site**. Each 
 | `solo.btn.opening_stripe` | Loading | Opening Stripe… |
 | `solo.error.checkout_failed` | Stripe error | Checkout failed. |
 | `solo.error.config` | Missing config | Could not load order-config.json. |
-| `solo.error.reach_checkout` | Network | Could not reach checkout. Try again or email twoplantainbros@gmail.com. |
+| `solo.error.reach_checkout` | Network | Could not reach checkout. Try again or email us. |
 
 ### Post-payment celebration (solo & case)
 
@@ -256,7 +256,7 @@ Edit tone and wording in this file, then ask to **sync copy to the site**. Each 
 | `case.btn.opening_stripe` | Loading | Opening Stripe… |
 | `case.error.checkout_failed` | Error | Checkout failed. |
 | `case.error.config` | Config | Could not load order-config.json. |
-| `case.error.reach_checkout` | Network | Could not reach checkout. Try again or email twoplantainbros@gmail.com. |
+| `case.error.reach_checkout` | Network | Could not reach checkout. Try again or email us. |
 
 *(Celebration strings: same IDs as `order.celebrate.*` above.)*
 
